@@ -39,7 +39,7 @@ resource "aws_key_pair" "ssh-key" {
 }
 
 resource "aws_instance" "myapp-server" {
-  ami           = "ami-05524d6658fcf35b6" # Amazon Linux 2023 Kernel 6.1 AMI
+  ami           = "ami-05266976ec8b353b8" # Amazon Linux 2023 Kernel 6.1 AMI
   instance_type = var. instance_type
   subnet_id     = var.subnet_id
   vpc_security_group_ids = [aws_security_group.web_sg.id]
